@@ -1,0 +1,1 @@
+This lab was somewhat difficult given I started late due to other classes. Still managed to get most of it done well enough. Important bits to remember is googles public IP being 8.8.8.8 since it could be useful in the future.
