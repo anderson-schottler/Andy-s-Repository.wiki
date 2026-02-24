@@ -1,0 +1,1 @@
+This lab was irritating just because it took me a while to figure out what sniffer was. I'm dumb, I'm sorry. Found it though. That will be important for the future.
