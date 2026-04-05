@@ -1,0 +1,1 @@
+I found it difficult at first but then got the hang of it, really just needed to pay attention to the connections and R3 could work.
