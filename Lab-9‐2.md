@@ -1,0 +1,1 @@
+Relatively Simple, just needed to connect the routers and do my proper research regarding the table. To do static routing really just requires remembering the commands to configure each router. Enable, Configure terminal, Ip address.
